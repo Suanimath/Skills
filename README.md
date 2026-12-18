@@ -1,6 +1,6 @@
 # Research Skills
 
-Four AI plugins for mathematical research, theory discovery, computational verification, and manuscript writing. Use them independently or pass proofs, constructions, and source notes between them as your work develops.
+Five AI plugins for mathematical research, theory discovery, computational verification, Lean formalization, and manuscript writing. Use them independently or pass proofs, constructions, and source notes between them as your work develops.
 
 ## Choose a plugin
 
@@ -9,6 +9,7 @@ Four AI plugins for mathematical research, theory discovery, computational verif
 | [Researchee](Researchee/) | `2.5.0` | A problem, its hypotheses, and any partial results | Proofs, constructions, or counterexamples. For an unresolved problem, a research record with established results and open steps. |
 | [Theoree](Theoree/) | `0.1.0` | Related mathematical phenomena or a proposed framework | Candidate common structures, checks against known frameworks, and attempts to prove consequences that advance the original problem. |
 | [Codee](Codee/) | `1.1.1` | An explicit construction, example, or algorithm | Annotated code, commands to run it, and results from checks it can perform with the available mathematical software. |
+| [Verifee](Verifee/) | `0.1.0` | A mathematical manuscript or proof and a Lean project | A formalization workflow with proof repair, axiom checks, and a report on remaining gaps. |
 | [Writee](Writee/) | `0.1.0` | A proof, research report, or manuscript draft | LaTeX sections or a full manuscript, with checks on prior work, citations, and attribution. |
 
 ## From a research question to a manuscript
@@ -22,6 +23,8 @@ If several examples suggest a shared structure, bring them to Theoree with the o
 Start at the step that matches the material you already have. When moving between plugins, pass the relevant files or excerpts yourself. Keep the hypotheses, source references, and limits of any computational check with the result they support. [Research-to-writing handoff](Researchee/skills/mathematical-research/references/writee-handoff.md) · [Codee handoffs](Codee/skills/codee-mathematical-construction/references/handoffs.md)
 
 ## Use the source packages
+
+[Verifee](Verifee/README.md) includes a local marketplace. Keep its hidden `.agents/` directory alongside `plugins/`. See the [main skill](Verifee/plugins/verifee/skills/verifee/SKILL.md) and [local test guide](Verifee/LOCAL_TEST.md).
 
 Each plugin directory is a complete source snapshot. Keep `plugin.json`, the hidden `.codex-plugin/` directory, and `skills/` together when importing the package into a compatible host. Follow that host’s installation instructions.
 
