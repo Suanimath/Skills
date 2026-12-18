@@ -1,0 +1,18 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "verifee",
+  "version": "0.1.0",
+  "description": "Local-first mathematical formalization and Lean verification workflows for Codex.",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Verifee",
+        "shortDescription": "Formalize and verify mathematical proofs with Lean.",
+        "category": "Productivity",
+        "defaultPrompt": [
+          "Verify a mathematical document using Verifee."
+        ]
+      }
+    }
+  }
+}

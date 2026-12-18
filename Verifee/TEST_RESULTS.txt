@@ -1,0 +1,12 @@
+test_audit (test_runner.Tests.test_audit) ... ok
+test_nonempty (test_runner.Tests.test_nonempty) ... ok
+test_path_escape (test_runner.Tests.test_path_escape) ... ok
+test_quick_no_process_and_cache (test_runner.Tests.test_quick_no_process_and_cache) ... ok
+test_report (test_runner.Tests.test_report) ... ok
+test_source_lock (test_runner.Tests.test_source_lock) ... ok
+test_timeout (test_runner.Tests.test_timeout) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.083s
+
+OK

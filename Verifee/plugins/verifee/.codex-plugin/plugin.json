@@ -1,0 +1,6 @@
+{
+  "name": "verifee",
+  "version": "0.1.0",
+  "description": "Local-first Lean verification workflows",
+  "skills": "./skills/"
+}
